@@ -1,0 +1,24 @@
+{
+  "name": "ai-customer-support-assistant",
+  "version": "1.0.0",
+  "description": "Week 1 Assignment 01 — AI Customer Support Assistant using Express and the native Gemini SDK (@google/genai)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "genai",
+    "gemini",
+    "express",
+    "customer-support"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0"
+  }
+}
